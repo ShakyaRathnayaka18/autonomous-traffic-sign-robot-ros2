@@ -1,0 +1,8 @@
+opencv-python
+numpy
+Pillow
+ultralytics
+transformers
+torch
+huggingface-hub
+websocket-client
